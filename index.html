@@ -4,154 +4,183 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#f5f1e8">
-<title>Warszawa · 18–20 grudnia</title>
-<meta name="claude:search" content="Jednostronicowy plan rodzinnego wyjazdu do Warszawy: hotel, dwa spektakle, obiad w restauracji z wybranymi daniami i niedzielna msza. Jasny, staroświecki wygląd jak papierowe menu, zdjęcia w ramkach i kropkowana trasa rysowana podczas przewijania. Plan wycieczki, agenda wyjazdu.">
+<meta name="theme-color" content="#c8302b">
+<title>Jedziemy do Warszawy! · 18–20 grudnia</title>
+<meta name="claude:search" content="Jednostronicowy plan rodzinnego weekendu w Warszawie: hotel, teatr, balet, kolacja w restauracji, niedzielna msza i powrót pociągiem. Wesoły zimowy wygląd: czerwony nagłówek ze śniegiem, karty jak naklejki, rysunki i zdjęcia przyklejone taśmą, kropkowana trasa z pętlami. Plan wycieczki, agenda wyjazdu.">
+<meta name="description" content="Cały plan naszego rodzinnego weekendu w Warszawie, od piątku do niedzieli.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://bswiftkey-lgtm.github.io/warszawa/">
+<meta property="og:title" content="Jedziemy do Warszawy! 18–20 grudnia">
+<meta property="og:description" content="Cały plan naszego rodzinnego weekendu w Warszawie, od piątku do niedzieli.">
+<meta property="og:image" content="https://bswiftkey-lgtm.github.io/warszawa/img/og.jpg">
+<meta property="og:image:secure_url" content="https://bswiftkey-lgtm.github.io/warszawa/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rysunek: cała rodzina z Barbi idzie zaśnieżoną ulicą Warszawy, w tle Pałac Kultury">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <main id="route">
-  <!-- kropkowana trasa rysowana przy przewijaniu -->
+  <!-- kropkowana trasa z pętlami, rysowana przy przewijaniu -->
   <svg id="trail" aria-hidden="true">
     <defs><mask id="trail-mask" maskUnits="userSpaceOnUse"><path id="trail-reveal"/></mask></defs>
     <path id="trail-base"/>
     <path id="trail-done" mask="url(#trail-mask)"/>
-    <g id="walker"><circle class="halo" r="14"/><circle class="dot" r="6"/></g>
+    <g id="walker"></g>
   </svg>
 
   <!-- POCZĄTEK -->
   <header class="hero">
-    <p class="date reveal">18–20 grudnia 2026</p>
-    <h1 class="reveal">Jedziemy<br>do Warszawy!</h1>
-    <p class="crew reveal">Krzysiu, Babcia Ewa, Mama, Blanka i&nbsp;Sonia</p>
-    <figure class="frame hero-photo reveal">
-      <img src="img/hero.jpg" alt="Pałac Kultury nocą">
-    </figure>
-    <p class="intro reveal">Tu jest cały plan, od piątku do niedzieli.<br>Przewijajcie powoli, wszystko pojawi się po kolei.</p>
-    <div class="cue stop" aria-hidden="true">
-      <svg viewBox="0 0 40 24"><path d="M4 4 L20 18 L36 4"/></svg>
-    </div>
+    <div class="snow" aria-hidden="true"></div>
+    <p class="date">18–20 grudnia 2026</p>
+    <h1>Jedziemy do Warszawy!</h1>
+    <p class="crew">Babcia Ewa, Mama, Blanka, Sonia i&nbsp;Krzysiu…</p>
+    <p class="star-line">No i&nbsp;oczywiście nasza gwiazda… <b class="barbi">Barbi</b></p>
+    <figure class="frame hero-photo"><img src="img/hero-xmas.jpg" alt="Choinka i lodowisko na Rynku Starego Miasta"></figure>
+    <p class="intro">Tu jest cały plan, od piątku do niedzieli.</p>
   </header>
+  <div class="cue stop" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M4 4 L20 18 L36 4"/></svg></div>
 
   <!-- ================= PIĄTEK ================= -->
-  <h2 class="day reveal"><span>Piątek</span><small>18 grudnia</small></h2>
+  <h2 class="day fri"><span>Piątek</span><small>18 grudnia</small></h2>
 
-  <article class="card">
+  <article class="card fri">
     <div class="stop badge">17:00</div>
-    <h3 class="reveal">Spotykamy się w&nbsp;hotelu</h3>
-    <figure class="frame reveal"><img src="img/novotel.jpg" alt="Hotel Novotel Warszawa Centrum" loading="lazy"></figure>
-    <p class="reveal">Hotel Novotel, w&nbsp;samym środku Warszawy. Zostawiamy walizki i&nbsp;idziemy coś zjeść: w&nbsp;hotelu albo w&nbsp;małej włoskiej restauracji tuż obok.</p>
-    <div class="ask reveal">
-      <p class="q">Czy wiecie, co stoi naprzeciwko hotelu?</p>
-      <p class="a">Pałac Kultury! Ma 42 piętra, a&nbsp;z&nbsp;tarasu na 30. piętrze widać całą Warszawę.</p>
+    <h3>Spotykamy się w&nbsp;hotelu</h3>
+    <figure class="frame" style="--r:1.2deg"><img src="img/novotel.jpg" alt="Hotel Novotel Warszawa Centrum" loading="lazy"></figure>
+    <p>Hotel Novotel, w&nbsp;samym środku Warszawy, naprzeciwko Pałacu Kultury i&nbsp;Nauki.</p>
+    <div class="ask">
+      <p class="q">Czy wiecie, ile gwiazdek ma hotel?</p>
+      <p class="a">Cztery! Piąta gwiazda dojeżdża w&nbsp;piątek o&nbsp;17:00.</p>
     </div>
   </article>
 
-  <article class="card">
+  <article class="card fri">
+    <div class="stop badge">kolacja</div>
+    <p>Napełnimy brzuszki w&nbsp;hotelu, potem zamawiamy Ubera i&nbsp;jedziemy do teatru.</p>
+    <figure class="frame wide" style="--r:-1.5deg"><img src="img/tramwaj.jpg" alt="Rysunek: cała rodzina z Barbi jedzie czerwonym tramwajem z napisem Uber" loading="lazy"></figure>
+  </article>
+
+  <article class="card fri">
     <div class="stop badge">19:30</div>
-    <p class="kicker reveal">Teatr Dramatyczny, w&nbsp;Pałacu Kultury</p>
-    <h3 class="show reveal">Fogg 2126</h3>
-    <figure class="poster reveal"><img src="img/fogg-plakat.jpg" alt="Plakat spektaklu FOGG 2126" loading="lazy"></figure>
-    <p class="reveal">Jest Sylwester roku 2125. Ava, piosenkarka z&nbsp;Warszawy przyszłości, daje koncert w&nbsp;Pałacu Kultury. Śpiewa piosenki swojego dalekiego pradziadka, ale zupełnie po nowemu.</p>
-    <div class="ask reveal">
+    <p class="kicker">Teatr Dramatyczny, w&nbsp;Pałacu Kultury</p>
+    <h3 class="show">Fogg 2126</h3>
+    <figure class="poster" style="--r:-2deg"><img src="img/fogg-plakat.jpg" alt="Plakat spektaklu FOGG 2126" loading="lazy"></figure>
+    <p>Jest Sylwester roku 2125. Ava, piosenkarka z&nbsp;Warszawy przyszłości, daje koncert w&nbsp;Pałacu Kultury. Śpiewa piosenki swojego dalekiego pradziadka (Mieczysława Fogga), ale zupełnie po nowemu.</p>
+    <div class="ask">
       <p class="q">Czy wiecie, kim był Mieczysław Fogg?</p>
       <p class="a">Najsłynniejszy piosenkarz przedwojennej Warszawy. Babcia Ewa na pewno zna jego piosenki!</p>
     </div>
     <div class="pair">
-      <figure class="frame reveal"><img src="img/fogg-1.jpg" alt="Scena ze spektaklu" loading="lazy"></figure>
-      <figure class="frame reveal"><img src="img/fogg-2.jpg" alt="Scena ze spektaklu" loading="lazy"></figure>
+      <figure class="frame" style="--r:-2.5deg"><img src="img/fogg-1.jpg" alt="Scena ze spektaklu" loading="lazy"></figure>
+      <figure class="frame" style="--r:2deg"><img src="img/fogg-2.jpg" alt="Scena ze spektaklu" loading="lazy"></figure>
     </div>
-    <p class="small reveal">Trwa 1 godz. 10 min. Będzie głośno, będzie dym i&nbsp;migające światła. Do teatru idziemy pieszo, to kilka minut.</p>
-    <a class="btn reveal" href="https://teatrdramatyczny.pl/fogg-2126" target="_blank" rel="noopener">Strona spektaklu</a>
+    <p class="small">Trwa 1 godz. 10 min.</p>
+    <a class="btn" href="https://teatrdramatyczny.pl/fogg-2126" target="_blank" rel="noopener">Strona spektaklu</a>
   </article>
 
   <!-- ================= SOBOTA ================= -->
-  <h2 class="day reveal"><span>Sobota</span><small>19 grudnia</small></h2>
+  <h2 class="day sat"><span>Sobota</span><small>19 grudnia</small></h2>
 
-  <article class="card">
+  <article class="card sat">
     <div class="stop badge">rano</div>
-    <h3 class="reveal">Śniadanie, a&nbsp;potem zakupy</h3>
-    <figure class="frame reveal"><img src="img/zakupy.jpg" alt="Świąteczne lampki w Warszawie" loading="lazy"></figure>
-    <p class="reveal">W grudniu całe miasto świeci się od lampek, więc lepiej mieć naładowany telefon.</p>
+    <h3>Śniadanie, a&nbsp;potem zwiedzanie!</h3>
+    <figure class="frame wide" style="--r:-1.4deg"><img src="img/czas-wolny.jpg" alt="Rysunek: Babcia z Barbi ciągnie wszystkich do sklepu, reszta rodziny ciągnie ją do muzeum" loading="lazy"></figure>
   </article>
 
-  <article class="card">
+  <article class="card sat">
     <div class="stop badge">17:00</div>
-    <p class="kicker reveal">Plac Piłsudskiego</p>
-    <h3 class="show reveal">U&nbsp;Wieniawy</h3>
+    <p class="kicker">Plac Piłsudskiego</p>
+    <h3 class="show">U&nbsp;Wieniawy</h3>
     <div class="pair">
-      <figure class="frame reveal"><img src="img/wieniawy-sala.jpg" alt="Sala restauracji U Wieniawy" loading="lazy"></figure>
-      <figure class="frame reveal"><img src="img/wieniawy-gabinet.jpg" alt="Gabinet w restauracji U Wieniawy" loading="lazy"></figure>
+      <figure class="frame" style="--r:2deg"><img src="img/wieniawy-sala.jpg" alt="Sala restauracji U Wieniawy" loading="lazy"></figure>
+      <figure class="frame" style="--r:-2.2deg"><img src="img/wieniawy-gabinet.jpg" alt="Gabinet w restauracji U Wieniawy" loading="lazy"></figure>
     </div>
-    <p class="reveal">Obiad w&nbsp;restauracji, w&nbsp;której jest jak w&nbsp;Warszawie sprzed stu lat. Dlatego ubieramy się trochę eleganciej.</p>
-    <div class="ask reveal">
+    <p>Kolacja w&nbsp;restauracji, w&nbsp;której jest jak w&nbsp;Warszawie sprzed stu lat. Dlatego ubieramy się trochę eleganciej.</p>
+    <div class="ask">
       <p class="q">Czy wiecie, kim był Wieniawa?</p>
-      <p class="a">Generał, przyjaciel Piłsudskiego i&nbsp;największy żartowniś przedwojennej Warszawy. Od niego wzięła się nazwa restauracji.</p>
+      <p class="a">Generał, przyjaciel Piłsudskiego i&nbsp;największy żartowniś przedwojennej Warszawy.</p>
     </div>
 
-    <h4 class="menu-title reveal">Brzuszki będą pełne</h4>
-    <p class="hint reveal">Przesuń palcem w&nbsp;bok →</p>
-    <div class="menu">
+    <h4 class="menu-title">Brzuszki będą pełne!</h4>
+    <div class="menu-nav">
+      <button type="button" class="arrow" id="menu-prev" aria-label="Poprzednie danie">←</button>
+      <p class="hint">Przesuń palcem w&nbsp;bok</p>
+      <button type="button" class="arrow" id="menu-next" aria-label="Następne danie">→</button>
+    </div>
+    <div class="menu" id="menu" tabindex="0" aria-label="Wybrane dania">
+      <div class="dish"><span class="tag">Blanka na pewno zje!</span><h5>De volaille</h5><p>kotlet z&nbsp;kurczaka z&nbsp;masełkiem w&nbsp;środku</p><b>83 zł</b></div>
       <div class="dish special"><span class="tag">Coś dla Babci</span><h5>Gołąbki po biłgorajsku</h5><p>z kaszą gryczaną i&nbsp;sosem grzybowym</p><b>85 zł</b></div>
-      <div class="dish special fire"><span class="tag">Coś dla Soni</span><h5>Naleśniki Crêpes Suzette</h5><p>kelner podpala je przy stole!</p><b>75 zł</b></div>
+      <div class="dish special"><span class="tag">Coś dla Soni</span><h5>Naleśniki Crêpes Suzette</h5><p>kelner podpala je przy stole!</p><b>75 zł</b></div>
       <div class="dish"><span class="tag">Na rozgrzewkę</span><h5>Rosół z&nbsp;kapłona</h5><p>z domowym makaronem</p><b>55 zł</b></div>
       <div class="dish"><span class="tag">Prawie jak w&nbsp;Wigilię</span><h5>Barszcz z&nbsp;uszkami</h5><p>czerwony, gorący</p><b>59 zł</b></div>
       <div class="dish"><span class="tag">Klasyka</span><h5>Pierogi</h5><p>z kapustą i&nbsp;grzybami albo z&nbsp;mięsem</p><b>69 zł</b></div>
-      <div class="dish"><span class="tag">Jak w&nbsp;domu</span><h5>Kotlet mielony</h5><p>z ziemniakami i&nbsp;buraczkami</p><b>79 zł</b></div>
-      <div class="dish"><span class="tag">Z niespodzianką</span><h5>De volaille</h5><p>kotlet z&nbsp;kurczaka z&nbsp;masełkiem w&nbsp;środku</p><b>83 zł</b></div>
       <div class="dish"><span class="tag">Coś więcej</span><h5>Kaczka</h5><p>z kopytkami i&nbsp;pieczonym jabłkiem</p><b>119 zł</b></div>
       <div class="dish"><span class="tag">Na deser</span><h5>Piernik</h5><p>ze śliwkami i&nbsp;gorzką czekoladą</p><b>56 zł</b></div>
     </div>
-    <a class="btn reveal" href="https://uwieniawy.pl/wp-content/uploads/2026/12/menu_U_WIENIAWY_A3_12_2026_PLnowa-sekcja.pdf" target="_blank" rel="noopener">Całe menu restauracji</a>
-    <p class="small reveal">Wychodzimy ok. 18:35. Do teatru jest 5 minut spacerem.</p>
+    <a class="btn" href="https://uwieniawy.pl/wp-content/uploads/2026/12/menu_U_WIENIAWY_A3_12_2026_PLnowa-sekcja.pdf" target="_blank" rel="noopener">Całe menu restauracji</a>
+    <div class="ask">
+      <p class="q">Zagadka: kto znajdzie na tym obrazku najwięcej błędów?</p>
+      <p class="a">Ten dostaje deser!</p>
+    </div>
+    <figure class="frame wide" style="--r:1.2deg"><img src="img/wieniawy-zagadka.jpg" alt="Rysunek: rodzina z Barbi przy stole w restauracji, kelner przyjmuje płatność" loading="lazy"></figure>
+    <p class="small">Wychodzimy ok. 18:35. Do teatru jest 5 minut spacerem.</p>
   </article>
 
-  <article class="card">
+  <article class="card sat">
     <div class="stop badge">19:00</div>
-    <p class="kicker reveal">Teatr Wielki, balet</p>
-    <h3 class="show script reveal">Coppélia</h3>
-    <figure class="frame reveal"><img src="img/coppelia-1.jpg" alt="Tancerz w skoku, balet Coppélia" loading="lazy"></figure>
-    <p class="reveal">Franz zakochuje się w&nbsp;dziewczynie, która całymi dniami siedzi w&nbsp;oknie. Tylko że to wcale nie dziewczyna, a&nbsp;lalka zrobiona przez dziwnego wynalazcę! Jego narzeczona Swanilda postanawia dać mu nauczkę.</p>
-    <div class="ask reveal">
-      <p class="q">Czy wiecie, czym balet różni się od zwykłego teatru?</p>
-      <p class="a">Nikt nic nie mówi. Całą historię opowiadają taniec i&nbsp;muzyka.</p>
-    </div>
-    <div class="ask reveal">
-      <p class="q">A gdzie dzieje się ta historia?</p>
-      <p class="a">W małym polskim miasteczku, dlatego w&nbsp;muzyce usłyszycie mazurka.</p>
+    <p class="kicker">Teatr Wielki, balet</p>
+    <h3 class="show">Coppélia</h3>
+    <figure class="frame" style="--r:-1.2deg"><img src="img/coppelia-1.jpg" alt="Tancerz w skoku, balet Coppélia" loading="lazy"></figure>
+    <p>Franz zakochuje się w&nbsp;dziewczynie, która całymi dniami siedzi w&nbsp;oknie. Tylko że to wcale nie dziewczyna, a&nbsp;lalka zrobiona przez dziwnego wynalazcę! Jego narzeczona Swanilda postanawia dać mu nauczkę.</p>
+    <div class="ask">
+      <p class="q">Czy wiecie, dlaczego Franz zakochał się w&nbsp;lalce?</p>
+      <p class="a">Bo była jedyną dziewczyną, która nigdy mu nie przerywała!</p>
     </div>
     <div class="pair">
-      <figure class="frame reveal"><img src="img/coppelia-2.jpg" alt="Swanilda i Franz" loading="lazy"></figure>
-      <figure class="frame reveal"><img src="img/coppelia-3.jpg" alt="Scena z baletu" loading="lazy"></figure>
+      <figure class="frame" style="--r:2.2deg"><img src="img/coppelia-2.jpg" alt="Swanilda i Franz" loading="lazy"></figure>
+      <figure class="frame" style="--r:-1.8deg"><img src="img/coppelia-3.jpg" alt="Scena z baletu" loading="lazy"></figure>
     </div>
-    <p class="small reveal">Trwa 2 godz. 10 min, z&nbsp;przerwą w&nbsp;środku.</p>
-    <a class="btn reveal" href="https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-19_19-00/" target="_blank" rel="noopener">Strona baletu</a>
+    <p class="small">Trwa 2 godz. 10 min, z&nbsp;przerwą w&nbsp;środku.</p>
+    <a class="btn" href="https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-19_19-00/" target="_blank" rel="noopener">Strona baletu</a>
   </article>
 
   <!-- ================= NIEDZIELA ================= -->
-  <h2 class="day reveal"><span>Niedziela</span><small>20 grudnia</small></h2>
+  <h2 class="day sun"><span>Niedziela</span><small>20 grudnia</small></h2>
 
-  <article class="card">
+  <article class="card sun">
     <div class="stop badge">rano</div>
-    <h3 class="reveal">Razem na mszę</h3>
-    <figure class="frame reveal"><img src="img/kosciol.jpg" alt="Kościół Wszystkich Świętych na placu Grzybowskim" loading="lazy"></figure>
-    <p class="reveal">Kościół Wszystkich Świętych na placu Grzybowskim. Msze rano: 8:00, 9:30 albo 11:00 (ta jest z&nbsp;udziałem dzieci).</p>
-    <div class="ask reveal">
+    <h3>Razem na mszę</h3>
+    <figure class="frame" style="--r:1.5deg"><img src="img/kosciol.jpg" alt="Kościół Wszystkich Świętych na placu Grzybowskim" loading="lazy"></figure>
+    <p>Kościół Wszystkich Świętych na placu Grzybowskim. Msze rano: 8:00, 9:30 albo 11:00 (ta jest z&nbsp;udziałem dzieci).</p>
+    <div class="ask">
       <p class="q">Czy wiecie, że to największy kościół w&nbsp;Warszawie?</p>
       <p class="a">Ma dwie wieże i&nbsp;stoi tu od ponad 140 lat.</p>
     </div>
-    <a class="btn reveal" href="https://wszyscyswieci.pl/" target="_blank" rel="noopener">Strona parafii</a>
+    <a class="btn" href="https://wszyscyswieci.pl/" target="_blank" rel="noopener">Strona parafii</a>
+  </article>
+
+  <article class="card sun">
+    <div class="stop badge">około 12:00</div>
+    <h3>Powrót do Dobczyc</h3>
+    <figure class="frame" style="--r:-1.3deg"><img src="img/pociag.jpg" alt="Rysunek: Blanka i Krzysiu jedzą wielkie śniadanie w pociągu" loading="lazy"></figure>
+    <p>Blania i&nbsp;Krzysiu wracają pociągiem… Brzuszki będą pełne 🙂</p>
   </article>
 
   <!-- KONIEC -->
   <footer class="outro">
     <div class="stop end-dot" aria-hidden="true"></div>
-    <p class="bye reveal">Do zobaczenia<br>w&nbsp;piątek o&nbsp;17:00!</p>
-    <p class="credits">Zdjęcia: Teatr Dramatyczny (fot. Bownik, Karolina Jóźwiak), Teatr Wielki – Opera Narodowa (fot. Ewa Krasucka), Restauracja U&nbsp;Wieniawy, Wikimedia Commons (CC BY / CC BY-SA).</p>
+    <div class="band">
+      <p class="bye">Do zobaczenia w&nbsp;piątek o&nbsp;17:00!</p>
+      <p class="credits">Zdjęcia: naTemat.pl (Stare Miasto), Teatr Dramatyczny (fot. Bownik, Karolina Jóźwiak), Teatr Wielki – Opera Narodowa (fot. Ewa Krasucka), Restauracja U&nbsp;Wieniawy, Wikimedia Commons (CC BY / CC BY-SA).</p>
+    </div>
   </footer>
 </main>
 
